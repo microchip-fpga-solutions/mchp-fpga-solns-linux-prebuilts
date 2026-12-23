@@ -1,34 +1,30 @@
-# mchp-fpga-solns-linux-prebuilts
+# Microchip FPGA Solutions Linux Prebuilts
 
-Prebuilt Linux binaries and SDKs (shared libraries + public headers) for
-Microchip FPGA solutions. Each solution lives under its own directory tree,
-so multiple solutions/apps can be added over time without affecting the
-others.
+This repository contains prebuilt Linux libraries (along with corresponding public headers)
+and binaries for Microchip FPGA solutions.
 
 ## Layout
 
 ```
-<solution>/<component>/
+<solution-domain>/<solution>/
     app/    prebuilt demo application binaries
     sdk/
         include/   public headers
         libs/      prebuilt shared libraries (.so)
 ```
 
-Each `app/` directory has its own `README.md` with a short description and
-a pointer to the full documentation (usage, command reference,
-troubleshooting) maintained in the corresponding application source repo.
+Each top-level subdirectory will have its own README.md, for example, in [pon/gpon/app](pon/gpon/app/) and [pon/gpon/sdk](pon/gpon/sdk/).
+
+Additional solutions will be added as new top-level directories alongside `pon/`.
 
 ## Available solutions
 
 - [`pon/gpon`](pon/gpon) - GPON OLT MAC SDK and the `mchp-gpon-olt-demo`
-  application. See [pon/gpon/app/README.md](pon/gpon/app/README.md).
+ application. Refer to [pon/gpon/app/README.md](pon/gpon/app/README.md) for details.
 
-Additional solutions will be added as new top-level directories alongside
-`pon/`.
 
 ## License
 
-Each solution carries its own `LICENSE` file. `pon/gpon` is MIT licensed,
+Each solution carries its own `LICENSE` file. For example, pon/gpon is MIT licensed:
 Copyright (c) 2026 Microchip Technology Inc. and its subsidiaries - see
-[pon/gpon/LICENSE](pon/gpon/LICENSE).
+[LICENSE](pon/gpon/LICENSE).
